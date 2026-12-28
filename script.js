@@ -301,16 +301,16 @@ function getCustomerName() {
 
 const foods = [
 
-    { name: "Chicken Dum Biryani", price: 150 },
-    { name: "Chicken Fried Rice", price: 80 },
-    { name: "Egg Fried Rice", price: 60 },
-    { name: "Paneer Biryani", price: 100 },
-    { name: "Veg Pulao", price: 70 },
-    { name: "Masala Dosa", price: 40 },
-    { name: "Onion Dosa", price: 50 },
-    { name: "Idli (4 Pieces)", price: 30 },
-    { name: "Poori (4 Pieces)", price: 40 },
-    { name: "Chicken Curry with Rice", price: 120 }
+    { name: "Chicken Dum Biryani", price: 150, image:"images/Chicken dum biryani.jpg"},
+    { name: "Chicken Fried Rice", price: 80, image:"images/chicken fried rice.jpg" },
+    { name: "Egg Fried Rice", price: 60, image:"images/egg fried rice.jpg" },
+    { name: "Paneer Biryani", price: 100, image:"images/paneer biryani.jpg" },
+    { name: "Veg Pulao", price: 70, image:"images/veg pulao.jpg" },
+    { name: "Masala Dosa", price: 40, image:"images/masala dosa.jpg" },
+    { name: "Onion Dosa", price: 50,image:"images/onion dosa.jpg" },
+    { name: "Idli (4 Pieces)", price: 30, image:"images/idli.jpg" },
+    { name: "Poori (4 Pieces)", price: 40, image:"images/poori.jpg" },
+    { name: "Chicken Curry with Rice", price: 120, image:"images/chicken curry.jpg" }
 
 ];
 
@@ -331,6 +331,7 @@ function displayFoods(items) {
         card.className = "food-card";
 
         card.innerHTML = `
+            <img src="${food.image}"alt=${food.name}">
             <h3>${food.name}</h3>
             <p>Price: ₹${food.price}</p>
             <button>Add to Cart</button>
@@ -344,6 +345,11 @@ function displayFoods(items) {
         });
 
         container.appendChild(card);
+        VanillaTilt.init(card,{
+            max: 15,
+            speed: 400,
+            glare: true,
+            "max-glare": 0.3       });
     });
 }
 
@@ -571,3 +577,68 @@ document.getElementById("foodSearch")
     displayCart();
 
 })();
+//GSAP Animation
+gsap.from("#canteenTitle",{ opacity:0,y: 50,duration:2,ease:"power2.out"});
+
+// Particles.js Background Animation
+
+particlesJS("particles-js", {
+    particles: {
+        number: {
+            value: 50,
+            density: {
+                enable: true,
+                value_area: 800
+            }
+        },
+
+        color: {
+            value: "#173b57"
+        },
+
+        shape: {
+            type: "circle"
+        },
+
+        opacity: {
+            value: 0.5
+        },
+
+        size: {
+            value: 3
+        },
+
+        line_linked: {
+            enable: true,
+            distance: 150,
+            color: "#173b57",
+            opacity: 0.3,
+            width: 1
+        },
+
+        move: {
+            enable: true,
+            speed: 2,
+            direction: "none",
+            random: false,
+            straight: false,
+            out_mode: "out"
+        }
+    },
+
+    interactivity: {
+        detect_on: "canvas",
+        events: {
+            onhover: {
+                enable: true,
+                mode: "grab"
+            },
+            onclick: {
+                enable: true,
+                mode: "push"
+            }
+        }
+    },
+
+    retina_detect: true
+});
