@@ -331,7 +331,7 @@ function displayFoods(items) {
         card.className = "food-card";
 
         card.innerHTML = `
-            <img src="${food.image}" alt="${food.name}">
+            <img src="${food.image}"alt=${food.name}">
             <h3>${food.name}</h3>
             <p>Price: ₹${food.price}</p>
             <button>Add to Cart</button>
