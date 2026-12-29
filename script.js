@@ -301,16 +301,16 @@ function getCustomerName() {
 
 const foods = [
 
-    { name: "Chicken Dum Biryani", price: 150, image:"images/Chicken dum biryani.jpg"},
-    { name: "Chicken Fried Rice", price: 80, image:"images/chicken fried rice.jpg" },
-    { name: "Egg Fried Rice", price: 60, image:"images/egg fried rice.jpg" },
-    { name: "Paneer Biryani", price: 100, image:"images/paneer biryani.jpg" },
-    { name: "Veg Pulao", price: 70, image:"images/veg pulao.jpg" },
-    { name: "Masala Dosa", price: 40, image:"images/masala dosa.jpg" },
-    { name: "Onion Dosa", price: 50,image:"images/onion dosa.jpg" },
-    { name: "Idli (4 Pieces)", price: 30, image:"images/idli.jpg" },
-    { name: "Poori (4 Pieces)", price: 40, image:"images/poori.jpg" },
-    { name: "Chicken Curry with Rice", price: 120, image:"images/chicken curry.jpg" }
+    { name: "Chicken Dum Biryani", price: 150, image:"Chicken dum biryani.jpg"},
+    { name: "Chicken Fried Rice", price: 80, image:"chicken fried rice.jpg" },
+    { name: "Egg Fried Rice", price: 60, image:"egg fried rice.jpg" },
+    { name: "Paneer Biryani", price: 100, image:"paneer biryani.jpg" },
+    { name: "Veg Pulao", price: 70, image:"veg pulao.jpg" },
+    { name: "Masala Dosa", price: 40, image:"masala dosa.jpg" },
+    { name: "Onion Dosa", price: 50,image:"onion dosa.jpg" },
+    { name: "Idli (4 Pieces)", price: 30, image:"idli.jpg" },
+    { name: "Poori (4 Pieces)", price: 40, image:"poori.jpg" },
+    { name: "Chicken Curry with Rice", price: 120, image:"chicken curry.jpg" }
 
 ];
 
